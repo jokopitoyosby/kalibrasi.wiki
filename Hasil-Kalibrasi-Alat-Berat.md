@@ -1,9 +1,9 @@
-### Excavator 1
+### Excavator SANY55U
 
 ```
 Voltage 0 = Empty
-Voltage 1.019 = XLiter Separoh
-Voltage 5.03 = Full (?)
+Voltage 1.019 = ?
+Voltage 5.03 = 130L
 
 ```
 
