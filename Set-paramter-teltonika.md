@@ -1,0 +1,23 @@
+
+### Ignition COunter
+```
+13500 = 1=Enable 0=Disable
+13501 = set value from 0 to integer max value
+
+52104 = Event Only 1:Enable 0:Disable
+52100 = Priority  
+	0 - Disabled
+	1 - Low
+	2 - High
+	3 - Panic
+52101 = Operan
+	0 - On Exit
+	1 - On Entrance
+	2 - On Both
+	3 - Monitoring
+	4 - On Hysteresis
+	5 - On Change
+	6 - On Delta Change
+
+setparam 13500:1;13501:0;52100:2;52101:3;52104:0
+```
