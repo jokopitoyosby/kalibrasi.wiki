@@ -21,3 +21,16 @@
 
 setparam 13500:1;13501:0;52100:2;52101:3;52104:0
 ```
+
+FItur mematikan/hidupkan mesin
+
+```
+Matikan fitur immobilizer
+
+setparam 11700:0
+
+matikan mesin dengan perintah
+setdigout 1
+hidupkan mesin dengan perintah
+setdigout 0
+```
