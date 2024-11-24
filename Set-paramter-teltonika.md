@@ -34,3 +34,9 @@ setdigout 1
 hidupkan mesin dengan perintah
 setdigout 0
 ```
+
+### Kalibrasi Analog Input
+
+50180:1 Priority = low
+50181:3 operand =monitoring
+setparam 50180:1;50181:3
