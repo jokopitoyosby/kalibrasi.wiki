@@ -21,3 +21,6 @@ ID GPS =11118
 {"source":"analog","analog_number":1,"analog_calibrations":[{"id":1,"liter":0,"voltage":5.03},{"id":2,"liter":26.10,"voltage":1.019},{"id":3,"liter":100,"voltage":0.01}]}
 ```
 
+```
+UPDATE vehicle SET fuel_setting='{"source":"analog","analog_number":1,"analog_calibrations":[{"id":1,"liter":0,"voltage":0.5},{"id":2,"liter":26.10,"voltage":1.019},{"id":3,"liter":100,"voltage":5.03}]}' WHERE id='11119';
+```
