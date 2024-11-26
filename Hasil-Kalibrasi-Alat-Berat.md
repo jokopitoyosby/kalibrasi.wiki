@@ -12,3 +12,12 @@ EXAVATOR WORD 260 (2023)
 ```
 Batas Bawah 0.468
 Batas Atas
+
+
+Data Kalibrasi sebelumnya
+EXCAVATOR SANY SY 55 U 2024
+ID GPS =11118
+```
+{"source":"analog","analog_number":1,"analog_calibrations":[{"id":1,"liter":0,"voltage":5.03},{"id":2,"liter":26.10,"voltage":1.019},{"id":3,"liter":100,"voltage":0.01}]}
+```
+
