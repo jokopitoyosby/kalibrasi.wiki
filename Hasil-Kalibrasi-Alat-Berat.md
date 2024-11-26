@@ -7,3 +7,8 @@ Voltage 5.03 = 100L
 
 ```
 
+EXAVATOR WORD 260 (2023)
+
+```
+Batas Bawah 0.468
+Batas Atas
