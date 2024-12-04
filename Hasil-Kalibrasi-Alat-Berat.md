@@ -30,4 +30,18 @@ UPDATE vehicle SET fuel_setting='{"source":"analog","analog_number":1,"analog_ca
 
 ```
 {"source":"analog","analog_number":1,"analog_calibrations":[{"id":1,"liter":0,"voltage":0.5},{"id":2,"liter":55,"voltage":8.87}]}
+
+DATA BASE SENSOR BBM
+
+Nama unit = Pick up DFSK
+
+Seri = 1,5 DVVT 
+
+Tahun = 2024
+
+Sensor Bbm = 
+- ketika bbm berada di kondisi full menunjukan voltase = 8,87volt
+- ketika bbm berada kondisi habis menunjukan voltase = 0,5volt
+- untuk kabel sensor bbm berwarna kuning garis merah
+
 ```
