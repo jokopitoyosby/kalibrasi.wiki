@@ -40,3 +40,13 @@ setdigout 0
 50180:1 Priority = low
 50181:3 operand =monitoring
 setparam 50180:1;50181:3
+
+### Interval update
+```
+10005:60
+10055:60
+10105:60
+10155:60
+
+setparam 10005:60;10055:60;10105:60;10155:60
+```
