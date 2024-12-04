@@ -39,7 +39,9 @@ setdigout 0
 
 50180:1 Priority = low
 50181:3 operand =monitoring
-setparam 50180:1;50181:3
+50185:300 Average
+
+setparam 50180:1;50181:3,50185:300
 
 ### Interval update
 ```
