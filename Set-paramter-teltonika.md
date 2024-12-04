@@ -52,3 +52,12 @@ setparam 50180:1;50181:3,50185:300
 
 setparam 10005:60;10055:60;10105:60;10155:60
 ```
+
+### Setting domain/IP
+```
+setparam 2004:namadomain
+setparam 2005:9000
+setparam 2006:0     # 0=TCP,1=UDP
+###Perintah Gabungan
+setparam 2004:namadomain;2005:9000;2006:0
+``
