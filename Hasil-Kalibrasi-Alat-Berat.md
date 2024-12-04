@@ -24,3 +24,10 @@ ID GPS =11118
 ```
 UPDATE vehicle SET fuel_setting='{"source":"analog","analog_number":1,"analog_calibrations":[{"id":1,"liter":0,"voltage":0.5},{"id":2,"liter":26.10,"voltage":1.019},{"id":3,"liter":100,"voltage":5.03}]}' WHERE id='11119';
 ```
+
+
+### Data DFSK PICKUP L 8155 VG RLY 2024
+
+```
+{"source":"analog","analog_number":1,"analog_calibrations":[{"id":1,"liter":0,"voltage":0.5},{"id":2,"liter":55,"voltage":8.87}]}
+```
