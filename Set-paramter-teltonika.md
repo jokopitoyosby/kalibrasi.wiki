@@ -55,9 +55,10 @@ setparam 10005:60;10055:60;10105:60;10155:60
 
 ### Setting domain/IP
 ```
+setparam 102:0 #disable sleep
 setparam 2004:namadomain
 setparam 2005:9000
 setparam 2006:0     # 0=TCP,1=UDP
 ###Perintah Gabungan
-setparam 2004:namadomain;2005:9000;2006:0
+setparam 2004:namadomain;2005:9000;2006:0;102:0
 ``
