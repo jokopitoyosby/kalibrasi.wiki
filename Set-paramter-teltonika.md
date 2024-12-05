@@ -61,4 +61,6 @@ setparam 2005:9000
 setparam 2006:0     # 0=TCP,1=UDP
 ###Perintah Gabungan
 setparam 2004:namadomain;2005:9000;2006:0;102:0
+//komplte
+setparam 2004:twingps.com;2005:8012;2006:0;102:0;11700:0;10005:10;10055:10;10105:10;10155:10
 ``
