@@ -47,3 +47,19 @@ Sensor Bbm =
 - untuk kabel sensor bbm berwarna kuning garis merah
 
 ```
+
+
+### Mobil Box
+
+```
+Nama unit = L300 box
+
+Tahun = 2019
+
+Sensor Bbm = 
+- ketika bbm berada di kondisi full menunjukan voltase = 12volt
+- ketika bbm berada kondisi habis menunjukan voltase = 0,5volt
+- untuk kabel sensor bbm berwarna kuning
+
+Kapasitas tangki 47 liter
+``
