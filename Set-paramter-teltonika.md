@@ -53,7 +53,7 @@ setparam 50180:1;50181:3,50185:300
 setparam 10005:60;10055:60;10105:60;10155:60
 ```
 
-### Setting domain/IP
+### Setting domain/IP Master
 ```
 setparam 102:0 #disable sleep
 setparam 2004:namadomain
@@ -64,3 +64,26 @@ setparam 2004:namadomain;2005:9000;2006:0;102:0
 //komplte
 setparam 2004:twingps.com;2005:8012;2006:0;102:0;11700:0;10005:10;10055:10;10105:10;10155:10
 ``
+
+
+### Setting domain/IP Backup
+```
+setparam 2007:namadomain
+setparam 2008:9000
+setparam 2009:0     # 0=TCP,1=UDP
+
+Kode 2010: Options
+1 - Backup
+2 - Duplicate
+3 - EGTS
+contoh setparam 2010:2
+
+<!--EndFragment-->
+</body>
+</html>
+###Perintah Gabungan
+setparam 2007:backup.twingps.com;2008:8012;2009:0
+``
+
+
+
